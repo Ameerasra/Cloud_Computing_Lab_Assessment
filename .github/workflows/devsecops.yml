@@ -14,7 +14,20 @@ jobs:
     defaults:
       run:
         working-directory: todo-api
-
+    services:
+          postgres:
+            image: postgres:16
+            env:
+              POSTGRES_DB: todo_db
+              POSTGRES_USER: postgres
+              POSTGRES_PASSWORD: testpassword
+            ports:
+              - 5432:5432
+            options: >-
+              --health-cmd "pg_isready -U postgres -d todo_db"
+              --health-interval 10s
+              --health-timeout 5s
+              --health-retries 5
     steps:
       # Step 1: Get source code from GitHub
       - name: Checkout Code
@@ -32,7 +45,7 @@ jobs:
       - name: Wait for PostgreSQL
         run: |
           for i in {1..30}; do
-            pg_isready -h localhost -p 5432 -U postgres -d ousl_db && exit 0
+            pg_isready -h localhost -p 5432 -U postgres -d todo_db && exit 0
             sleep 2
           done
           exit 1
