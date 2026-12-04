@@ -1,9 +1,9 @@
-package com.example.todo_api.service;
+package com.lab.todo_api.service;
 
-import com.example.todo_api.dto.TaskRequest;
-import com.example.todo_api.entity.Task;
-import com.example.todo_api.exception.ResourceNotFoundException;
-import com.example.todo_api.repository.TaskRepository;
+import com.lab.todo_api.dto.TaskRequest;
+import com.lab.todo_api.entity.Task;
+import com.lab.todo_api.exception.ResourceNotFoundException;
+import com.lab.todo_api.repository.TaskRepository;
 
 import org.springframework.stereotype.Service;
 

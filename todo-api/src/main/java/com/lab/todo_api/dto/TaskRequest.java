@@ -1,6 +1,6 @@
-package com.example.todo_api.dto;
+package com.lab.todo_api.dto;
 
-import com.example.todo_api.entity.Priority;
+import com.lab.todo_api.entity.Priority;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;

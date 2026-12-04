@@ -1,8 +1,8 @@
-package com.example.todo_api.controller;
+package com.lab.todo_api.controller;
 
-import com.example.todo_api.dto.TaskRequest;
-import com.example.todo_api.entity.Task;
-import com.example.todo_api.service.TaskService;
+import com.lab.todo_api.dto.TaskRequest;
+import com.lab.todo_api.entity.Task;
+import com.lab.todo_api.service.TaskService;
 
 import jakarta.validation.Valid;
 

@@ -1,4 +1,4 @@
-package com.example.todo_api.exception;
+package com.lab.todo_api.exception;
 
 public class ResourceNotFoundException extends RuntimeException {
 

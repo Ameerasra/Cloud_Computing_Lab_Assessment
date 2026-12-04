@@ -1,4 +1,4 @@
-package com.example.todo_api.exception;
+package com.lab.todo_api.exception;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

@@ -1,4 +1,4 @@
-package com.example.todo_api.entity;
+package com.lab.todo_api.entity;
 
 import jakarta.persistence.*;
 import java.time.LocalDateTime;

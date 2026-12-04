@@ -1,6 +1,6 @@
-package com.example.todo_api.repository;
+package com.lab.todo_api.repository;
 
-import com.example.todo_api.entity.Task;
+import com.lab.todo_api.entity.Task;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
