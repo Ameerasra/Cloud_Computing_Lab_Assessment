@@ -18,8 +18,7 @@ FROM eclipse-temurin:21-jre-alpine
 WORKDIR /app
 
 # Create a non-root user
-RUN groupadd -g 10001 appgroup && \
-    useradd -u 10001 -g appgroup -s /sbin/nologin appuser
+RUN addgroup -S appgroup && adduser -S appuser -G appgroup
 
 # Copy the generated JAR
 COPY --from=build /app/target/*.jar app.jar
