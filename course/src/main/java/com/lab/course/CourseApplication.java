@@ -16,7 +16,7 @@ public class CourseApplication {
 
     static class Enrollment {
 
-    public int id;
+    public Integer id;
     public String studentName;
     public String courseName;
     public String email;
@@ -26,7 +26,7 @@ public class CourseApplication {
     }
 
     // Parameterized constructor
-    public Enrollment(int id, String studentName,
+    public Enrollment(Integer id, String studentName,
                       String courseName, String email) {
         this.id = id;
         this.studentName = studentName;
