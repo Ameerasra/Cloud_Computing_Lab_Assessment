@@ -12,7 +12,7 @@ import java.util.List;
 @SpringBootApplication
 @RestController
 @RequestMapping("/api/enrollments")
-public class CourseEnrollmentApplication {
+public class CourseApplication {
 
     // Enrollment model
     static class Enrollment {
@@ -36,7 +36,7 @@ public class CourseEnrollmentApplication {
     private int nextId = 1;
 
     public static void main(String[] args) {
-        SpringApplication.run(CourseEnrollmentApplication.class, args);
+        SpringApplication.run(CourseApplication.class, args);
     }
 
     // CREATE - Add enrollment
