@@ -3,10 +3,9 @@ server:
 
 spring:
   application:
-    name: todo-api
-    
+    name: course
   datasource:
-    url: "jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/todo_db?sslmode=${DB_SSLMODE:require}"
+    url: "jdbc:postgresql://${DB_HOST:localhost}:5432/course_db?sslmode=require"
     username: ${DB_USER:postgres}
     password: ${DB_PASS:Ous1CloudPass2026!}
     driver-class-name: org.postgresql.Driver

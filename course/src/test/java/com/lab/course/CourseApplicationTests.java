@@ -1,10 +1,10 @@
-package com.lab.todo_api;
+package com.lab.course;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class TodoApiApplicationTests {
+class CourseApplicationTests {
 
 	@Test
 	void contextLoads() {
