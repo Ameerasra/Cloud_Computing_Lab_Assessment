@@ -12,7 +12,9 @@ import java.util.List;
 @SpringBootApplication
 @RestController
 @RequestMapping("/api/enrollments")
-static class Enrollment {
+public class CourseApplication {
+
+    static class Enrollment {
 
     public int id;
     public String studentName;
