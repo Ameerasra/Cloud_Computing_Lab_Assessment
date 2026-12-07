@@ -12,23 +12,26 @@ import java.util.List;
 @SpringBootApplication
 @RestController
 @RequestMapping("/api/enrollments")
-public class CourseApplication {
+static class Enrollment {
 
-    // Enrollment model
-    static class Enrollment {
-        public int id;
-        public String studentName;
-        public String courseName;
-        public String email;
+    public int id;
+    public String studentName;
+    public String courseName;
+    public String email;
 
-        public Enrollment(int id, String studentName,
-                          String courseName, String email) {
-            this.id = id;
-            this.studentName = studentName;
-            this.courseName = courseName;
-            this.email = email;
-        }
+    // No-argument constructor
+    public Enrollment() {
     }
+
+    // Parameterized constructor
+    public Enrollment(int id, String studentName,
+                      String courseName, String email) {
+        this.id = id;
+        this.studentName = studentName;
+        this.courseName = courseName;
+        this.email = email;
+    }
+}
 
     // Temporary storage
     private List<Enrollment> enrollments = new ArrayList<>();
